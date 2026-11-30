@@ -10,7 +10,7 @@
     "typecheck": "next typegen && tsc --noEmit"
   },
   "dependencies": {
-    "@icons-pack/react-simple-icons": "^13.15.1",
+    "@icons-pack/react-simple-icons": "^13.16.0",
     "next": "^16.4.6",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
